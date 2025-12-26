@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    --accent: 59 130 246; /* Modern blue */
+    --bg-light: 255 255 255;
+    --text-primary: 15 23 42;
+    --text-secondary: 51 65 85;
+    --border-color: 226 232 240;
+  }
+
+  * {
+    border-color: rgb(var(--border-color));
+  }
+
+  body {
+    background-color: rgb(var(--bg-light));
+    color: rgb(var(--text-primary));
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+
+  p {
+    @apply text-base leading-relaxed;
+  }
+}
+
+@layer components {
+  .section-wrapper {
+    @apply py-24 px-4 md:px-8 lg:px-16;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .text-balance-heading {
+    @apply text-balance;
+  }
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
