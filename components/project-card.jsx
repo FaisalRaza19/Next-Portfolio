@@ -3,7 +3,15 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Github, ExternalLink } from 'lucide-react'
 import Link from 'next/link'
 
-export default function ProjectCard({ id, title, shortDescription, image, tags, github, demo, }) {
+export default function ProjectCard({
+  id,
+  title,
+  shortDescription,
+  image,
+  tags,
+  github,
+  demo,
+}) {
   return (
     <motion.div
       whileHover={{ y: -8 }}
@@ -12,9 +20,9 @@ export default function ProjectCard({ id, title, shortDescription, image, tags, 
       {/* Project Image */}
       <div className="relative overflow-hidden bg-gray-100 h-64">
         <img
-          src={image || "/placeholder.svg"}
+          src={image || '/placeholder.svg'}
           alt={title}
-          className="w-full h-full object-fit group-hover:scale-105 transition-transform duration-500"
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
           <div className="flex gap-3">
@@ -25,6 +33,7 @@ export default function ProjectCard({ id, title, shortDescription, image, tags, 
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.1 }}
                 className="p-2 bg-white rounded-full text-gray-900 hover:bg-blue-600 hover:text-white transition-colors"
+                title="View Source Code"
               >
                 <Github size={20} />
               </motion.a>
@@ -36,6 +45,7 @@ export default function ProjectCard({ id, title, shortDescription, image, tags, 
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.1 }}
                 className="p-2 bg-white rounded-full text-gray-900 hover:bg-blue-600 hover:text-white transition-colors"
+                title="View Live Demo"
               >
                 <ExternalLink size={20} />
               </motion.a>
@@ -51,11 +61,13 @@ export default function ProjectCard({ id, title, shortDescription, image, tags, 
             {title}
           </h3>
         </Link>
-        <p className="text-[rgb(var(--text-secondary))] text-sm mb-4 line-clamp-2">
+
+        {/* Business-focused Description */}
+        <p className="text-[rgb(var(--text-secondary))] text-sm mb-4 line-clamp-3">
           {shortDescription}
         </p>
 
-        {/* Tags */}
+        {/* Key Tags Highlight */}
         <div className="flex flex-wrap gap-2 mb-4">
           {tags.map((tag) => (
             <span
@@ -67,13 +79,13 @@ export default function ProjectCard({ id, title, shortDescription, image, tags, 
           ))}
         </div>
 
-        {/* View Button */}
+        {/* View Project Button */}
         <Link href={`/projects/${id}`}>
           <motion.button
             whileHover={{ gap: 8 }}
             className="w-full flex items-center justify-center gap-2 py-3 text-blue-600 font-medium hover:text-blue-700 transition-colors"
           >
-            View Project <ArrowRight size={16} />
+            Learn How This Helps Businesses <ArrowRight size={16} />
           </motion.button>
         </Link>
       </div>

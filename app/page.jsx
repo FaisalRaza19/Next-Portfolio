@@ -8,9 +8,7 @@ import Button from '@/components/button'
 import SectionWrapper from '@/components/section-wrapper'
 import ProjectCard from '@/components/project-card'
 import Link from 'next/link'
-import {allProjects} from "../temp/projectData.js"
-
-
+import { allProjects } from '../temp/projectData.js'
 
 export default function Home() {
   return (
@@ -26,9 +24,9 @@ export default function Home() {
             transition={{ duration: 0.8 }}
           >
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-headings font-bold mb-6 text-balance-heading">
-              Crafting Digital{' '}
+              DevOps &{' '}
               <span className="bg-gradient-to-r from-blue-600 to-blue-400 bg-clip-text text-transparent">
-                Excellence
+                Cloud Engineer
               </span>
             </h1>
           </motion.div>
@@ -39,8 +37,8 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-lg md:text-xl text-[rgb(var(--text-secondary))] mb-8 max-w-2xl mx-auto"
           >
-            Full-stack developer creating modern, scalable web applications with clean code and
-            exceptional user experiences.
+            I help businesses <strong>deploy, launch, and maintain reliable applications and websites</strong>.
+            Focused on <strong>fast AWS, Docker, and CI/CD setups</strong> for scalable and stable business solutions.
           </motion.p>
 
           <motion.div
@@ -85,7 +83,7 @@ export default function Home() {
               Featured Projects
             </h2>
             <p className="text-[rgb(var(--text-secondary))] text-lg max-w-2xl">
-              A selection of projects showcasing modern development practices and design excellence
+              Selected projects demonstrating reliable, scalable business applications and cloud deployments
             </p>
           </motion.div>
 
@@ -119,7 +117,7 @@ export default function Home() {
         </div>
       </SectionWrapper>
 
-      {/* Skills Preview */}
+      {/* Technical Expertise */}
       <SectionWrapper>
         <div className="container-max">
           <motion.div
@@ -137,10 +135,10 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { category: 'Frontend', skills: ['React', 'Next.js', 'Java Script', 'Tailwind CSS'] },
-              { category: 'Backend', skills: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB'] },
-              { category: 'Tools', skills: ['Git', 'Docker', 'Vercel', 'AWS'] },
-              { category: 'Design', skills: ['Figma', 'UI/UX', 'Responsive Design', 'Animation'] },
+              { category: 'Cloud & DevOps', skills: ['AWS', 'Docker', 'Kubernetes', 'GitHub Actions'] },
+              { category: 'Backend', skills: ['Node.js', 'Express', 'MongoDB', 'PostgreSQL'] },
+              { category: 'Frontend', skills: ['React', 'Next.js', 'Tailwind CSS'] },
+              { category: 'Tools & Monitoring', skills: ['CI/CD', 'Logging & Monitoring', 'Vercel'] },
             ].map((skillGroup, i) => (
               <motion.div
                 key={skillGroup.category}
@@ -175,7 +173,7 @@ export default function Home() {
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-4">Ready to Work Together?</h2>
             <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">
-              Let's discuss your next project and create something amazing together.
+              Ready to launch or stabilize your online system? I help businesses deploy and maintain <strong>scalable, reliable applications</strong>.
             </p>
             <Link href="/contact">
               <button className="px-8 py-4 bg-white text-blue-600 font-bold rounded-lg hover:bg-blue-50 transition-colors inline-flex items-center gap-2">

@@ -11,27 +11,26 @@ const experiences = [
     year: 'Late 2025 - Present',
     title: 'Cloud-Native Full Stack Engineer',
     company: 'Enterprise E-Commerce Project',
-    description: 'Architecting a scalable microservices-based e-commerce platform using a Turborepo monorepo. I developed distinct services (Auth, Order, Payment) using Node.js (Fastify & Hono) and orchestrated event-driven communication via Apache Kafka. Deploying containerized services to AWS using Kubernetes (K3s) and Amazon ECR, ensuring high availability and robust CI/CD pipelines.'
+    description: 'Architected a scalable microservices e-commerce platform using a Turborepo monorepo. Developed services (Auth, Order, Payment) with Node.js (Fastify & Hono) and orchestrated event-driven communication via Apache Kafka. Deployed containerized services to AWS using Kubernetes (K3s) and Amazon ECR with robust CI/CD pipelines.',
   },
   {
     year: '2024 - 2025',
     title: 'MERN Stack Developer',
     company: 'Personal & Startup Projects',
-    description: 'Built complex full-stack applications including a comprehensive Job Portal and a DLD management system. Utilized the MERN stack to handle RESTful APIs, complex database schemas with MongoDB, and secure authentication. Focused on state management and creating responsive, data-driven user interfaces.',
+    description: 'Built full-stack applications like Job Portal and DLD management system. Focused on secure authentication, REST APIs, complex database schemas, and responsive user interfaces using MERN stack.',
   },
   {
     year: '2023 - 2024',
     title: 'Frontend Developer',
     company: 'UI/UX & Web Apps',
-    description: 'Developed high-fidelity frontend replicas (Netflix Clone) and utility applications (Weather App, News Monkey). Mastered React.js fundamentals, Tailwind CSS for styling, and responsive design principles to create engaging user experiences.',
+    description: 'Developed high-fidelity frontend projects (Netflix Clone, Weather App, News Monkey). Mastered React.js, Tailwind CSS, and responsive design principles for engaging user experiences.',
   },
-];
-
+]
 
 const skills = [
   {
     category: 'Frontend & Architecture',
-    items: ['Next.js', 'React', 'Turborepo', 'Tailwind CSS', 'Java Script', 'Clerk Auth', 'Stripe'],
+    items: ['Next.js', 'React', 'Turborepo', 'Tailwind CSS', 'JavaScript', 'Clerk Auth', 'Stripe'],
   },
   {
     category: 'Backend & Microservices',
@@ -39,7 +38,7 @@ const skills = [
   },
   {
     category: 'DevOps & Cloud',
-    items: ['Docker', 'Kubernetes (K3s/K8s)', 'AWS (EC2/ECR/EKS)', 'GitHub Actions', 'Linux', 'Git','Jenkins'],
+    items: ['Docker', 'Kubernetes (K3s/K8s)', 'AWS (EC2/ECR/EKS)', 'GitHub Actions', 'Linux', 'Git', 'Jenkins'],
   },
 ]
 
@@ -65,10 +64,7 @@ export default function About() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-xl text-[rgb(var(--text-secondary))] max-w-3xl mx-auto"
           >
-            Hi, I’m Faisal Raza, a Software Engineer specializing in scalable Microservices and Cloud-Native architectures.
-            I move beyond simple web apps to build complex, event-driven systems using technologies like Kafka, Kubernetes,
-            and Fastify. My passion lies in solving architectural challenges—from orchestrating Docker containers on AWS
-            to optimizing database queries in high-performance SaaS environments.
+            Hi, I’m Faisal Raza, a Software Engineer turning complex ideas into scalable, cloud-native solutions. I design and deploy modern web apps, microservices, and event-driven systems using tools like Kafka, Kubernetes, Fastify, and AWS. I love solving architectural challenges and building software that scales.
           </motion.p>
         </div>
       </section>
@@ -97,22 +93,16 @@ export default function About() {
               viewport={{ once: true }}
               className="space-y-6"
             >
-              <div>
-                <h2 className="text-3xl font-bold mb-4">Who I Am</h2>
-                <p className="text-[rgb(var(--text-secondary))] leading-relaxed mb-4">
-                  I am a full-stack engineer driven by technical complexity. While I have a strong background in frontend design,
-                  my core expertise is in backend engineering and DevOps.
-                </p>
-                <p className="text-[rgb(var(--text-secondary))] leading-relaxed mb-4">
-                  Currently, I am focused on building distributed systems using <strong>Microservices</strong>.
-                  I have hands-on experience deploying production-grade applications to <strong>AWS</strong> using 
-                  <strong> Kubernetes</strong> and managing asynchronous data flows with <strong>Kafka</strong>.
-                </p>
-                <p className="text-[rgb(var(--text-secondary))] leading-relaxed">
-                  Whether it's debugging a Docker container or setting up a multi-tenant monorepo, I enjoy the
-                  entire lifecycle of software development.
-                </p>
-              </div>
+              <h2 className="text-3xl font-bold mb-4">Who I Am</h2>
+              <p className="text-[rgb(var(--text-secondary))] leading-relaxed mb-4">
+                I am a full-stack engineer passionate about building robust, scalable systems that deliver real business value. My focus is on <strong>backend architecture, DevOps, and cloud-native solutions</strong>, while also crafting smooth, responsive frontends.
+              </p>
+              <p className="text-[rgb(var(--text-secondary))] leading-relaxed mb-4">
+                I specialize in <strong>Microservices, Kubernetes, Docker, and AWS deployments</strong>, ensuring your applications are highly available, secure, and performant.
+              </p>
+              <p className="text-[rgb(var(--text-secondary))] leading-relaxed">
+                Whether it’s orchestrating containerized services, setting up CI/CD pipelines, or optimizing high-traffic SaaS platforms, I enjoy managing the full software lifecycle from development to production.
+              </p>
             </motion.div>
           </div>
         </div>
@@ -122,7 +112,6 @@ export default function About() {
       <SectionWrapper className="bg-gray-50">
         <div className="container-max">
           <h2 className="text-4xl font-bold mb-12">Experience</h2>
-
           <div className="space-y-8">
             {experiences.map((exp, i) => (
               <motion.div
@@ -154,7 +143,6 @@ export default function About() {
       <SectionWrapper>
         <div className="container-max">
           <h2 className="text-4xl font-bold mb-12">Skills & Technologies</h2>
-
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {skills.map((skillGroup, i) => (
               <motion.div
@@ -183,6 +171,22 @@ export default function About() {
               </motion.div>
             ))}
           </div>
+        </div>
+      </SectionWrapper>
+
+      {/* Call to Action */}
+      <SectionWrapper className="bg-gradient-to-r from-blue-600 to-blue-500 text-white text-center">
+        <div className="container-max py-16">
+          <Heart className="mx-auto mb-4 text-white" size={40} />
+          <h2 className="text-4xl font-bold mb-4">Want to build something together?</h2>
+          <p className="text-lg mb-8 max-w-xl mx-auto">
+            I help startups and businesses bring their ideas to life with fast, reliable, and scalable web applications.
+          </p>
+          <motion.div whileHover={{ scale: 1.05 }}>
+            <a href="/contact">
+              <button size="lg">Let's Talk</button>
+            </a>
+          </motion.div>
         </div>
       </SectionWrapper>
 

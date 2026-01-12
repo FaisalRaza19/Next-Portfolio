@@ -13,8 +13,8 @@ export default function Contact() {
   const [isLoading, setIsLoading] = useState(false)
   const [submitted, setSubmitted] = useState(false)
   const [showAlert, setShowAlert] = useState(false)
-  const [alertType, setAlertType] = useState("success")
-  const [alertMessage, setAlertMessage] = useState("")
+  const [alertType, setAlertType] = useState('success')
+  const [alertMessage, setAlertMessage] = useState('')
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -49,14 +49,14 @@ export default function Contact() {
       )
 
       setIsLoading(false)
-      setFormData({ name: "", email: "", message: "" })
+      setFormData({ name: '', email: '', message: '' })
       setSubmitted(true)
-      showAlertMessage("success", "Your message has been sent!")
+      showAlertMessage('success', 'Your message has been sent successfully!')
       setTimeout(() => setSubmitted(false), 5000)
     } catch (error) {
       setIsLoading(false)
-      console.log(error)
-      showAlertMessage("danger", "Something went wrong!")
+      console.error(error)
+      showAlertMessage('danger', 'Oops! Something went wrong. Please try again.')
     }
   }
 
@@ -73,7 +73,7 @@ export default function Contact() {
             transition={{ duration: 0.8 }}
             className="text-5xl md:text-6xl font-bold mb-6"
           >
-            Get in Touch
+            Let's Build Your Next Project
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -81,7 +81,7 @@ export default function Contact() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-xl text-[rgb(var(--text-secondary))] max-w-2xl mx-auto"
           >
-            Have a project in mind? Let's collaborate and create something amazing together.
+            I help businesses deploy, launch, and maintain reliable apps & websites with fast AWS + Docker + CI/CD setups. Fill the form below and let's start turning your ideas into reality.
           </motion.p>
         </div>
       </section>
@@ -90,6 +90,7 @@ export default function Contact() {
       <SectionWrapper>
         <div className="container-max">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+
             {/* Contact Info */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}
@@ -101,8 +102,7 @@ export default function Contact() {
               <div>
                 <h2 className="text-3xl font-bold mb-6">Contact Information</h2>
                 <p className="text-[rgb(var(--text-secondary))] mb-8">
-                  Feel free to reach out to me through any of the following channels. I'll get back
-                  to you as soon as possible.
+                  Reach out through any of the following channels, or fill the form to discuss your project. I respond quickly and professionally.
                 </p>
               </div>
 
@@ -123,7 +123,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-semibold">Phone</h3>
-                    <p className="text-[rgb(var(--text-secondary))]">03252518398</p>
+                    <p className="text-[rgb(var(--text-secondary))]">+92 325 2518398</p>
                   </div>
                 </motion.div>
 
@@ -134,7 +134,7 @@ export default function Contact() {
                   <div>
                     <h3 className="font-semibold">Location</h3>
                     <p className="text-[rgb(var(--text-secondary))]">
-                      59 Ghosha-e-ahbab Faiz 3 Multan Chungi Multan Road Lahore
+                      Lahore, Pakistan
                     </p>
                   </div>
                 </div>
@@ -149,17 +149,14 @@ export default function Contact() {
               viewport={{ once: true }}
             >
               {showAlert && (
-                <div
-                  className={`p-4 rounded-lg mb-4 ${alertType === "success" ? "bg-green-100 text-green-800" : "bg-red-100 text-red-800"
-                    }`}
-                >
+                <div className={`p-4 rounded-lg mb-4 ${alertType === 'success' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}`}>
                   {alertMessage}
                 </div>
               )}
 
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
-                  <label className="block text-sm font-medium mb-2">Name</label>
+                  <label className="block text-sm font-medium mb-2">Full Name</label>
                   <input
                     type="text"
                     name="name"
@@ -167,7 +164,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-3 rounded-lg border border-[rgb(var(--border-color))] focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
-                    placeholder="Your name"
+                    placeholder="Your Name"
                   />
                 </div>
 
@@ -180,7 +177,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-3 rounded-lg border border-[rgb(var(--border-color))] focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all"
-                    placeholder="your@email.com"
+                    placeholder="you@example.com"
                   />
                 </div>
 
@@ -191,9 +188,9 @@ export default function Contact() {
                     value={formData.message}
                     onChange={handleChange}
                     required
-                    rows={5}
+                    rows={6}
                     className="w-full px-4 py-3 rounded-lg border border-[rgb(var(--border-color))] focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600 transition-all resize-none"
-                    placeholder="Your message here..."
+                    placeholder="Describe your project, challenges, or questions..."
                   />
                 </div>
 
@@ -216,12 +213,8 @@ export default function Contact() {
                 </button>
 
                 {submitted && (
-                  <motion.div
-                    initial={{ opacity: 0, y: -10 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    className="p-4 bg-green-50 border border-green-200 rounded-lg text-green-700 mt-4"
-                  >
-                    ✓ Message sent successfully! I'll get back to you soon.
+                  <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="p-4 bg-green-50 border border-green-200 rounded-lg text-green-700 mt-4">
+                    ✓ Thank you! Your message has been received. I will respond within 24 hours.
                   </motion.div>
                 )}
               </form>
